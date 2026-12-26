@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mansion is a digital magazine covering technology, gaming, international news, sports, product reviews and innovation.">
+  <meta name="theme-color" content="#1769d2">
+  <title>Mansion — Technology, Gaming, News & More</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Mansion home"><span class="brand-mark">M</span><span>MANSION</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#latest">Latest</a><a href="#categories">Categories</a><a href="about.html">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+        <a class="publish-link" href="admin.html">＋ Publish</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> THE WORLD, EXPLAINED</span>
+        <h1>Ideas, stories &amp; technology shaping <span>what's next.</span></h1>
+        <p>Your daily destination for technology, gaming, global news, sports and the products moving our world forward.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#latest">Explore stories <span>→</span></a><a class="text-link" href="#categories">Browse categories</a></div>
+        <div class="hero-note"><span class="note-dot"></span> Curious minds. Clear perspectives.</div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85" alt="Modern workspace with a computer">
+        <div class="floating-card"><span class="floating-icon">✦</span><div><strong>More than tech</strong><small>Stories across the world</small></div></div>
+      </div>
+    </section>
+
+    <section class="container category-section" id="categories">
+      <div class="section-heading"><div><span class="eyebrow">EXPLORE MANSION</span><h2>Browse by interest</h2></div><p>Find the stories you care about.</p></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="container latest-section" id="latest">
+      <div class="section-heading latest-heading"><div><span class="eyebrow">FRESH PERSPECTIVES</span><h2 id="articleHeading">Latest articles</h2></div>
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search articles..." aria-label="Search articles"><button id="clearSearch" aria-label="Clear search">×</button></div>
+      </div>
+      <div class="filter-row"><div class="filter-chips" id="filterChips"></div><span class="result-count" id="resultCount"></span></div>
+      <div class="article-grid" id="articleGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><div class="empty-icon">⌕</div><h3>No stories found</h3><p>Try another search or category.</p><button class="secondary-btn" id="resetFilters">Show all articles</button></div>
+    </section>
+
+    <section class="newsletter container">
+      <div><span class="eyebrow">THE MANSION BRIEFING</span><h2>Stay curious. Stay informed.</h2><p>Explore fresh perspectives across the topics that matter.</p></div>
+      <a class="primary-btn" href="#latest">Read the latest <span>→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="index.html"><span class="brand-mark">M</span><span>MANSION</span></a><p>Technology. Culture. The world around us.</p><span>© <span id="year"></span> Mansion. All rights reserved.</span></div></footer>
+  <script src="js/articles.js"></script><script src="js/app.js"></script>
+</body>
+</html>
